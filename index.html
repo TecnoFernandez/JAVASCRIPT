@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Preguntados</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<h1>🎯 Preguntados </h1>
+
+<div class="ruleta-container">
+  <div id="flecha" aria-hidden="true"></div>
+  <canvas id="ruleta" width="300" height="300" aria-label="Ruleta de categoría"></canvas>
+  <div style="margin-top:8px;">
+    <button id="girar">Girar Ruleta 🎡</button>
+  </div>
+</div>
+
+<div id="pregunta-container" class="hidden" aria-live="polite">
+  <p id="pregunta"></p>
+  <div id="respuestas"></div>
+  <p>Tiempo restante: <span id="tiempo">15</span> s</p>
+</div>
+
+<div class="score">
+  <p>Jugador 1: <span id="puntos1">0</span></p>
+  <p>Jugador 2: <span id="puntos2">0</span></p>
+  <p>Meta: <span id="meta">5</span></p>
+  <p>Turno: <span id="turno">Jugador 1</span></p>
+</div>
+
+</div>
+
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="card">
+    <p id="mensaje">Mensaje</p>
+    <div style="display:flex; gap:10px; justify-content:center; margin-top:10px;">
+      <button id="cerrar">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
